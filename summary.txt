@@ -1,0 +1,1 @@
+ git log shows commit history,git show shows changes of a specific commit,git diff shows unstaged changes
